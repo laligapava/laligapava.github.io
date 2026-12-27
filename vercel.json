@@ -15,6 +15,31 @@
    "source": "/privacidad-cookies.html",
    "destination": "/privacidad-cookies/",
    "permanent": true
+  },
+  {
+   "source": "/competiciones/",
+   "destination": "/ligas/",
+   "permanent": true
+  },
+  {
+   "source": "/competiciones/futbol-7/",
+   "destination": "/ligas/futbol-7/",
+   "permanent": true
+  },
+  {
+   "source": "/competiciones/futbol-7-femenino/",
+   "destination": "/ligas/futbol-7-femenino/",
+   "permanent": true
+  },
+  {
+   "source": "/competiciones/futbol-5/",
+   "destination": "/ligas/futbol-5/",
+   "permanent": true
+  },
+  {
+   "source": "/eventos/",
+   "destination": "/copas/",
+   "permanent": true
   }
  ],
  "headers": [
