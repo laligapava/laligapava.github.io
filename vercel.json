@@ -211,6 +211,15 @@
    ]
   },
   {
+   "source": "/assets/escudos/(.*)",
+   "headers": [
+    {
+     "key": "X-Robots-Tag",
+     "value": "noindex"
+    }
+   ]
+  },
+  {
    "source": "/fotos/(.*)",
    "headers": [
     {
