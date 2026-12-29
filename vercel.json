@@ -40,6 +40,151 @@
    "source": "/eventos/",
    "destination": "/copas/",
    "permanent": true
+  },
+  {
+   "source": "/equipos/marroni/",
+   "destination": "https://laligapava.klasifica.app/team/73",
+   "permanent": true
+  },
+  {
+   "source": "/equipos/velika/",
+   "destination": "https://laligapava.klasifica.app/team/80",
+   "permanent": true
+  },
+  {
+   "source": "/equipos/montau-gava/",
+   "destination": "https://laligapava.klasifica.app/team/97",
+   "permanent": true
+  },
+  {
+   "source": "/equipos/olimpo/",
+   "destination": "https://laligapava.klasifica.app/team/88",
+   "permanent": true
+  },
+  {
+   "source": "/equipos/panzer/",
+   "destination": "https://laligapava.klasifica.app/team/72",
+   "permanent": true
+  },
+  {
+   "source": "/equipos/quillo-united/",
+   "destination": "https://laligapava.klasifica.app/team/79",
+   "permanent": true
+  },
+  {
+   "source": "/equipos/roda-nois/",
+   "destination": "https://laligapava.klasifica.app/team/100",
+   "permanent": true
+  },
+  {
+   "source": "/equipos/staff-fc/",
+   "destination": "https://laligapava.klasifica.app/team/74",
+   "permanent": true
+  },
+  {
+   "source": "/equipos/pescaito/",
+   "destination": "https://laligapava.klasifica.app/team/86",
+   "permanent": true
+  },
+  {
+   "source": "/equipos/nakama/",
+   "destination": "https://laligapava.klasifica.app/team/90",
+   "permanent": true
+  },
+  {
+   "source": "/equipos/gente-de-zona/",
+   "destination": "https://laligapava.klasifica.app/team/81",
+   "permanent": true
+  },
+  {
+   "source": "/equipos/west-jamon/",
+   "destination": "https://laligapava.klasifica.app/team/84",
+   "permanent": true
+  },
+  {
+   "source": "/equipos/garchandgo/",
+   "destination": "https://laligapava.klasifica.app/team/77",
+   "permanent": true
+  },
+  {
+   "source": "/equipos/recreativo-hierba/",
+   "destination": "https://laligapava.klasifica.app/team/76",
+   "permanent": true
+  },
+  {
+   "source": "/equipos/mamitongas/",
+   "destination": "https://laligapava.klasifica.app/team/83",
+   "permanent": true
+  },
+  {
+   "source": "/equipos/milagritos/",
+   "destination": "https://laligapava.klasifica.app/team/94",
+   "permanent": true
+  },
+  {
+   "source": "/equipos/junior/",
+   "destination": "https://laligapava.klasifica.app/team/89",
+   "permanent": true
+  },
+  {
+   "source": "/equipos/pachanguitas/",
+   "destination": "https://laligapava.klasifica.app/team/93",
+   "permanent": true
+  },
+  {
+   "source": "/equipos/magol/",
+   "destination": "https://laligapava.klasifica.app/team/95",
+   "permanent": true
+  },
+  {
+   "source": "/equipos/pollablava/",
+   "destination": "https://laligapava.klasifica.app/team/99",
+   "permanent": true
+  },
+  {
+   "source": "/equipos/betis365/",
+   "destination": "https://laligapava.klasifica.app/team/85",
+   "permanent": true
+  },
+  {
+   "source": "/equipos/chiricirco/",
+   "destination": "https://laligapava.klasifica.app/team/91",
+   "permanent": true
+  },
+  {
+   "source": "/equipos/estrella-coja/",
+   "destination": "https://laligapava.klasifica.app/team/87",
+   "permanent": true
+  },
+  {
+   "source": "/equipos/recreativo-huevo/",
+   "destination": "https://laligapava.klasifica.app/team/82",
+   "permanent": true
+  },
+  {
+   "source": "/equipos/yeguas-grises/",
+   "destination": "https://laligapava.klasifica.app/team/75",
+   "permanent": true
+  },
+  {
+   "source": "/equipos/jagger-munchen/",
+   "destination": "https://laligapava.klasifica.app/team/98",
+   "permanent": true
+  },
+  {
+   "source": "/equipos/payo-vallecano/",
+   "destination": "https://laligapava.klasifica.app/team/78",
+   "permanent": true
+  },
+  {
+   "source": "/equipos/omiedo/",
+   "destination": "https://laligapava.klasifica.app/team/96",
+   "permanent": true
+  },
+  {
+   "source": "/equipos/",
+   "destination": "https://laligapava.klasifica.app/?tab=teams",
+   "permanent": true
   }
  ],
  "headers": [
